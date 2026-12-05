@@ -425,7 +425,6 @@ function setupConn(col){
   conn.on('open',()=>{conn.send({t:'hi',name:pName(),tm:mpTime});if(col==='w'){bT=mpTime;fnM.style.display='none';launchMp()}});
   conn.on('data',d=>{
     if(d.t==='hi'){oppName=d.name||tr('friend');if(col==='b'){bT=d.tm||600;fnM.style.display='none';launchMp()}updHdr()}
-    if(d.t==='mv'){wT=d.wT;blT=d.blT;execMove(d.f,d.to,d.pr,1)}
     if(d.t==='rst')rst(1);if(d.t==='chat')addChat(oppName||tr('friend'),d.txt);if(d.t==='draw')drawM.style.display='flex';
     if(d.t==='drawAns'){if(d.ok){end=1;clearInterval(bTimer);st.textContent=tr('drawAg');endBtns()}else st.textContent=tr('drawDecl')}
     if(d.t==='res'){end=1;clearInterval(bTimer);st.textContent=tr('resOpp');endBtns()}
