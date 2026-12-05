@@ -496,6 +496,7 @@ function bot(){
 document.addEventListener('click',function(e){
   const t=e.target.closest('button,[id^="bot"],[id^="t"],[id^="mt"],[id^="trIt"],#sfRow,#sugLink,[data-sf],[data-trelo],[data-pr]');
   if(!t)return;
+  alert("КЛИК СРАБОТАЛ: " + (t.id || t.textContent));
   if(t.dataset.sf){pSf(+t.dataset.sf,t);return}
   if(t.dataset.trelo){pTrElo(+t.dataset.trelo,t);return}
   if(t.dataset.pr){pk(t.dataset.pr);return}
