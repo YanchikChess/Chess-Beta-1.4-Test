@@ -199,6 +199,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#1e1e1e;color:#ff
   <div style="display:flex;gap:6px;justify-content:center;margin-top:8px"><button id="endRstBtn" class="rb">🔄 Реванш</button><button id="endHomeBtn" class="rb hm-b">🏠 Меню</button></div>
 </div></div>
 <script>
+window.onerror = function(msg, url, line) { alert("Ошибка: " + msg + " на строке " + line); };
 function gid(id){return document.getElementById(id)}
 const b=gid('b'),st=gid('st'),mn=gid('mn'),pm=gid('pm'),pg=gid('pg'),eg=gid('eg'),sfArr=gid('sfArr'),abM=gid('abM'),fnM=gid('fnM'),stM=gid('stM'),profM=gid('profM'),endM=gid('endM'),drawM=gid('drawM'),pNameIn=gid('pNameIn'),pErr=gid('pErr'),sugMail=gid('sugMail');
 const homeView=gid('homeView'),gameView=gid('gameView'),playBtn=gid('playBtn'),selInfo=gid('selInfo'),homeBtn=gid('homeBtn'),cornerExitBtn=gid('cornerExitBtn'),hintBtn=gid('hintBtn'),undoBtn=gid('undoBtn'),drawBtn=gid('drawBtn'),resBtn=gid('resBtn'),pgnBox=gid('pgnBox'),chatBox=gid('chatBox'),chatLog=gid('chatLog'),chatIn=gid('chatIn');
